@@ -104,12 +104,15 @@ export default function CountUp({
   useEffect(() => {
     const unsubscribe = springValue.on('change', (latest: number) => {
       if (ref.current) {
-        ref.current.textContent = formatValue(latest);
+        // The spring creeps through its last few digits for seconds, so snap once it is close
+        const target = direction === 'down' ? from : to;
+        const isClose = Math.abs(target - latest) <= Math.abs(to - from) * 0.005;
+        ref.current.textContent = formatValue(isClose ? target : latest);
       }
     });
 
     return () => unsubscribe();
-  }, [springValue, formatValue]);
+  }, [springValue, formatValue, direction, from, to]);
 
   return <span className={className} ref={ref} />;
 }

@@ -55,7 +55,11 @@ export default function ResearchPage() {
                       ★ first author
                     </span>
                   )}
-                  <h2 className="text-base md:text-lg font-bold text-white group-hover:text-green-400 transition-colors line-clamp-2">
+                  <h2
+                    className={`font-bold group-hover:text-green-400 transition-colors ${
+                      paper.featured ? 'text-lg md:text-xl text-green-400' : 'text-base md:text-lg text-white line-clamp-2'
+                    }`}
+                  >
                     {paper.title}
                   </h2>
                   <div className="flex flex-wrap items-center gap-2 md:gap-4 text-xs text-gray-400">

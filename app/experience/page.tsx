@@ -69,6 +69,10 @@ const experience: Experience[] = [
     date: 'February 2022 - Present',
     description: `Took multiple blockchain projects from prototype through product development.`,
     highlights: [
+      'Defrost, a launch hub for Web3 startups: Polkadot Hackathon DeFi champion two years in a row, 2024 and 2025.',
+      'SaigonDAO, a lending protocol for Southeast Asian communities: SEA Ideathon 2025 champion.',
+      'TradeClub, a social trading and prediction market platform: 1st Runner-Up plus the Envio bounty at the MetaMask hackathon 2025.',
+      'Terrum, real estate tokenization on U2U Network, with branding support from U2U.',
       'Earned $13,000+ in prizes, grants and early-stage funding.',
       'Led Web3 workshops and seminars at universities.',
     ],
@@ -96,14 +100,24 @@ const awards: { group: string; items: Award[] }[] = [
       {
         result: '3rd Prize',
         event: 'AGRITECH 2026, a startup innovation competition in high-tech agriculture',
+        prize: '~$2,400',
         link: {
           label: 'article (Vietnamese)',
           url: 'https://httt.uit.edu.vn/chuc-mung-nhom-sinh-vien-uit-dat-giai-ba-tai-cuoc-thi-khoi-nghiep-doi-moi-sang-tao-agritech-2026/',
         },
       },
-      { result: '3rd Prize', event: 'Green Agriculture & ESG Initiative Competition' },
+      {
+        result: '3rd Place',
+        event: 'Superteam Vietnam "Bring Your Web2 Ideas Onchain"',
+        prize: '$500',
+      },
+      { result: 'Top 5 Startup', event: 'NexGen 2026, New Energy Nexus Vietnam', prize: '~$460' },
+      {
+        result: '3rd Prize',
+        event: 'Green Agriculture & ESG Initiative Competition',
+        prize: '~$350',
+      },
       { result: 'Top 30 of 6,500 projects', event: 'Data For Life 2026' },
-      { result: 'Top 5 Startup', event: 'NexGen 2026, New Energy Nexus Vietnam' },
       { result: 'Bronze Medal', event: 'Design, Fabrication & Application Competition' },
       {
         result: 'Encouragement Prize, Digital Business Idea',
@@ -121,11 +135,6 @@ const awards: { group: string; items: Award[] }[] = [
         result: '1st Runner-Up + enterprise bounty',
         event: 'MetaMask Developers Hackathon 2025',
         prize: '$2,000',
-      },
-      {
-        result: '2nd Runner-Up + bounty',
-        event: 'Superteam Vietnam "Bring Your Web2 Ideas Onchain"',
-        prize: '$500',
       },
     ],
   },

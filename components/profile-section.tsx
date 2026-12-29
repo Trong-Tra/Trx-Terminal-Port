@@ -88,7 +88,7 @@ export default function ProfileSection() {
   }, [isVisible]);
 
   const stats = [
-    { number: 5, suffix: '+', label: 'hackathons conquered' },
+    { number: 12, label: 'hackathons conquered' },
     { number: 4, label: 'research papers' },
     { number: coffeeCount, label: 'coffee consumed', isGlitch: true },
   ];
@@ -108,7 +108,7 @@ export default function ProfileSection() {
   ];
 
 
-  const aboutText = `I'm building TORO, a traceability platform on Solana that verifies and reconciles supply-chain data, starting with Vietnamese seafood exports. Before that I built products for Nami Exchange, including a TWAP executor on Hyperliquid that won its hackathon track and became a flagship customer product. I've won 5+ hackathons and authored 4 blockchain research papers, including one as first author. And yes, I'm still a huge fan of cyberpunk aesthetics. If you fw what I'm building, hit me up. Let's do some bizz, choom!`;
+  const aboutText = `I'm building TORO, a traceability platform on Solana that verifies and reconciles supply-chain data, starting with Vietnamese seafood exports. Before that I built products for Nami Exchange, including a TWAP executor on Hyperliquid that won its hackathon track and became a flagship customer product. I've placed in 12 hackathons and startup competitions and authored 4 blockchain research papers, including one as first author. And yes, I'm still a huge fan of cyberpunk aesthetics. If you fw what I'm building, hit me up. Let's do some bizz, choom!`;
 
   const scrollToContact = () => {
     const contactSection = document.getElementById('contact-section');
@@ -208,7 +208,7 @@ export default function ProfileSection() {
                         </>
                       ) : (
                         <span className={isGlitching && stat.isGlitch ? 'animate-bounce' : ''}>
-                          {stat.isGlitch ? stat.number : <><CountUp to={stat.number as number} duration={2} separator="," />{stat.suffix}</>}
+                          {stat.isGlitch ? stat.number : <CountUp to={stat.number as number} duration={2} separator="," />}
                         </span>
                       )}
                     </div>

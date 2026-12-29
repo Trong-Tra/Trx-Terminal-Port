@@ -17,23 +17,7 @@ export interface ResearchPaper {
 }
 
 export const research: ResearchPaper[] = [
-  {
-    title: 'TraceGuard-DeFi: Confound-Aware Counterfactual Replay for Attributing DeFi Exploits and Sandwich Attacks',
-    date: 'NSS-SocialSec 2026 · Oct 30 - Nov 1, 2026',
-    role: 'Co-Author',
-    description: `Replays Ethereum transactions to test what actually caused a victim's loss in an exploit or sandwich attack, and declines to answer when the evidence isn't comparable.`,
-    achievements: [
-      "Confirmed 33 of 39 sandwich attacks on real mainnet data.",
-      "My part: the MEV prevention work."
-    ],
-    technologies: [
-      "DeFi Security",
-      "MEV",
-      "Sandwich Attacks",
-      "Transaction Replay",
-      "go-ethereum"
-    ],
-  },
+  // Pinned first; the rest are newest first
   {
     title: 'Verifiable AI Reviewers: Decentralized Skill Matching and Soulbound Reputation for Multi-Agent Peer Review',
     date: 'MAPR 2026 · Aug 2026',
@@ -53,6 +37,23 @@ export const research: ResearchPaper[] = [
       "Solidity"
     ],
     publicationLink: 'https://ieeexplore.ieee.org/abstract/document/11685704',
+  },
+  {
+    title: 'TraceGuard-DeFi: Confound-Aware Counterfactual Replay for Attributing DeFi Exploits and Sandwich Attacks',
+    date: 'NSS-SocialSec 2026 · Oct 30 - Nov 1, 2026',
+    role: 'Co-Author',
+    description: `Replays Ethereum transactions to test what actually caused a victim's loss in an exploit or sandwich attack, and declines to answer when the evidence isn't comparable.`,
+    achievements: [
+      "Confirmed 33 of 39 sandwich attacks on real mainnet data.",
+      "My part: the MEV prevention work."
+    ],
+    technologies: [
+      "DeFi Security",
+      "MEV",
+      "Sandwich Attacks",
+      "Transaction Replay",
+      "go-ethereum"
+    ],
   },
   {
     title: 'Proof-of-Merit: A Reputation-Weighted VRF-PoA Consensus and Governance for Educational Blockchains',

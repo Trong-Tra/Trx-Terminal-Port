@@ -14,7 +14,7 @@ const products = [
     description:
       'Product traceability on Solana, starting with Vietnamese seafood exports. TORO verifies and reconciles supply-chain data, with the goal of fewer returned shipments and smoother exports.',
     tags: ['Solana', 'Traceability', 'Supply Chain', 'AI'],
-    award: '3rd Prize, AGRITECH 2026',
+    award: 'Founded, Multiple National & International Prizes',
     link: 'https://toro.com.vn',
   },
   {
@@ -64,8 +64,8 @@ const products = [
 ];
 
 const stats = [
-  { label: 'Hackathon Wins', value: 5, isNumber: true, suffix: '+' },
-  { label: 'Prizes & Funding', value: 13000, isNumber: true, prefix: '$', suffix: '+' },
+  { label: 'Hackathons & Contests', value: 12, isNumber: true },
+  { label: 'Prizes & Funding', value: 15000, isNumber: true, prefix: '$', suffix: '+' },
   { label: 'Active Since', value: '2022', isNumber: false },
   { label: 'Sleepless Days', value: 26, isNumber: true },
 ];
