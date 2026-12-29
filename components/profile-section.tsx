@@ -88,16 +88,16 @@ export default function ProfileSection() {
   }, [isVisible]);
 
   const stats = [
-    { number: 5, label: 'hackathons conquered' },
-    { number: 2, label: 'research publications' },
+    { number: 5, suffix: '+', label: 'hackathons conquered' },
+    { number: 4, label: 'research papers' },
     { number: coffeeCount, label: 'coffee consumed', isGlitch: true },
   ];
 
   const statusLines = [
-    '> looking for bounty',
-    '> open for hacking',
-    '> on payroll',
-    '> corpo atm :(',
+    '> building TORO',
+    '> ex-corpo, now founder',
+    '> tracing tuna onchain',
+    '> open for partnerships',
     '> compiling σ̴͒͜͠ÿ̵̝ѕ̶͙̈́т̷̖͠ε̴̯̅м̶̘̚ ̴̼̕d̶͚̐г̷̦͝ι̶̇ͅƒ̷̝͌τ̵̲̀…',
     '> ѣ̶̫͐r̶̘̈́e̵̺̎a̷͔̍t̷̤̑h̸̞̓ι̵̡̕n̵̡̅g̵̗͘ ̵̝̒p̵͙̏a̶͓̿c̵͙̈́k̶̯̈́ę̴̓t̵̺̑ѕ̸̠̈…',
     '> coffee.exe running',
@@ -108,7 +108,7 @@ export default function ProfileSection() {
   ];
 
 
-  const aboutText = `I'm a web3 builder and a blockchain researcher, I work on various things within the blockchain space. I believe in decentralized and transparency. My expertise lies in DeFi, and while we're not there yet, I believe a world free from centralized control where people are no longer pawns of big corporations -yes, I'm a huge fan of cyberpunk aesthetics. If you fw what I stand for, hit me up. Let do some bizz choom!`;
+  const aboutText = `I'm building TORO, a traceability platform on Solana that verifies and reconciles supply-chain data, starting with Vietnamese seafood exports. Before that I built products for Nami Exchange, including a TWAP executor on Hyperliquid that won its hackathon track and became a flagship customer product. I've won 5+ hackathons and authored 4 blockchain research papers, including one as first author. And yes, I'm still a huge fan of cyberpunk aesthetics. If you fw what I'm building, hit me up. Let's do some bizz, choom!`;
 
   const scrollToContact = () => {
     const contactSection = document.getElementById('contact-section');
@@ -208,7 +208,7 @@ export default function ProfileSection() {
                         </>
                       ) : (
                         <span className={isGlitching && stat.isGlitch ? 'animate-bounce' : ''}>
-                          {stat.isGlitch ? stat.number : <CountUp to={stat.number as number} duration={2} separator="," />}
+                          {stat.isGlitch ? stat.number : <><CountUp to={stat.number as number} duration={2} separator="," />{stat.suffix}</>}
                         </span>
                       )}
                     </div>

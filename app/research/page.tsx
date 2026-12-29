@@ -6,21 +6,11 @@ import ResearchModal from '@/components/research-modal';
 import { research } from './research-data';
 import { Calendar, User } from 'lucide-react';
 import Typewriter from '@/components/typewriter';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useState } from 'react';
 
 export default function ResearchPage() {
   const [selectedPaper, setSelectedPaper] = useState<number | null>(null);
-  const [showInPressNotice, setShowInPressNotice] = useState(false);
-
-  const handlePublicationClick = (e: React.MouseEvent<HTMLAnchorElement>, link: string) => {
-    if (link === '#' || !link) {
-      e.preventDefault();
-      e.stopPropagation();
-      setShowInPressNotice(true);
-      setTimeout(() => setShowInPressNotice(false), 3000);
-    }
-  };
 
   return (
     <div className="min-h-screen bg-black text-white font-mono">
@@ -55,9 +45,16 @@ export default function ResearchPage() {
                   ease: "easeOut"
                 }}
                 onClick={() => setSelectedPaper(idx)}
-                className="border border-gray-700 bg-black/50 p-4 md:p-6 space-y-3 md:space-y-4 hover:border-green-400 transition-all cursor-pointer group"
+                className={`border bg-black/50 p-4 md:p-6 space-y-3 md:space-y-4 hover:border-green-400 transition-all cursor-pointer group ${
+                  paper.featured ? 'border-green-400 shadow-[0_0_20px_rgba(74,222,128,0.2)]' : 'border-gray-700'
+                }`}
               >
                 <div className="space-y-2 md:space-y-3">
+                  {paper.featured && (
+                    <span className="inline-block px-2 py-1 text-xs font-bold bg-green-400 text-black">
+                      ★ first author
+                    </span>
+                  )}
                   <h2 className="text-base md:text-lg font-bold text-white group-hover:text-green-400 transition-colors line-clamp-2">
                     {paper.title}
                   </h2>
@@ -94,20 +91,23 @@ export default function ResearchPage() {
                 </div>
 
                 <div className="pt-2">
-                  <a
-                    href={paper.publicationLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      handlePublicationClick(e, paper.publicationLink);
-                    }}
-                    className="inline-flex items-center gap-2 px-3 py-2 md:px-4 md:py-3 bg-green-400 text-black hover:bg-green-500 transition-colors font-bold text-sm md:text-base"
-                  >
-                    <span>↗</span>
-                    <span className="hidden sm:inline">Read Full Publication</span>
-                    <span className="sm:hidden">Read Publication</span>
-                  </a>
+                  {paper.publicationLink ? (
+                    <a
+                      href={paper.publicationLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="inline-flex items-center gap-2 px-3 py-2 md:px-4 md:py-3 bg-green-400 text-black hover:bg-green-500 transition-colors font-bold text-sm md:text-base"
+                    >
+                      <span>↗</span>
+                      <span className="hidden sm:inline">Read Full Publication</span>
+                      <span className="sm:hidden">Read Publication</span>
+                    </a>
+                  ) : (
+                    <span className="inline-block px-3 py-2 md:px-4 md:py-3 border border-gray-600 text-gray-400 text-sm md:text-base">
+                      indexing soon
+                    </span>
+                  )}
                 </div>
               </motion.div>
             ))}
@@ -127,45 +127,6 @@ export default function ResearchPage() {
       </main>
 
       <Footer />
-
-      {/* In Press Notice Modal */}
-      <AnimatePresence>
-        {showInPressNotice && (
-          <>
-            {/* Darker overlay */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="fixed inset-0 bg-black/60 z-80"
-              onClick={() => setShowInPressNotice(false)}
-            />
-            
-            {/* Notice box */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.9 }}
-              transition={{ duration: 0.2 }}
-              className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-90 bg-black border-2 border-green-400 p-6 md:p-8 w-[90%] max-w-sm"
-            >
-              <div className="text-center space-y-4">
-                <p className="text-green-400 text-2xl md:text-xl font-bold">📄</p>
-                <p className="text-white font-semibold text-base md:text-lg">Publication In Press</p>
-                <p className="text-gray-400 text-sm">
-                  This publication is currently under review and will be available soon.
-                </p>
-                <button
-                  onClick={() => setShowInPressNotice(false)}
-                  className="mt-4 px-6 py-2 bg-green-400 text-black hover:bg-green-500 transition-colors font-bold w-full md:w-auto"
-                >
-                  Got it
-                </button>
-              </div>
-            </motion.div>
-          </>
-        )}
-      </AnimatePresence>
     </div>
   );
 }

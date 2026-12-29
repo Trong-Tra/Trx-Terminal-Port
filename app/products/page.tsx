@@ -10,59 +10,63 @@ import { motion } from 'framer-motion';
 
 const products = [
   {
+    name: 'TORO',
+    description:
+      'Product traceability on Solana, starting with Vietnamese seafood exports. TORO verifies and reconciles supply-chain data, with the goal of fewer returned shipments and smoother exports.',
+    tags: ['Solana', 'Traceability', 'Supply Chain', 'AI'],
+    award: '3rd Prize, AGRITECH 2026',
+    link: 'https://toro.com.vn',
+  },
+  {
     name: 'Hakifi',
     description:
-      'Production-grade DeFi platform at Nami Foundation featuring my VWAP-hugged TWAP formula innovation. Optimized execution engine that hugs market price while minimizing slippage and MEV exposure.',
+      "Nami Foundation's production DeFi platform, featuring my VWAP-based TWAP execution design.",
     tags: ['DeFi', 'TWAP', 'MEV', 'Production'],
     award: 'Shipped at Nami Foundation - Real product in production',
     link: 'https://hakifi.xyz/',
   },
   {
-    name: 'TradeClub',
-    description:
-      'Social trading on steroids, compete, copy, and liquidate or get liquidated. The degen engine for EVM blockchains.',
-    tags: ['SocialFi', 'TradeFi', 'DeFi', 'GameFi'],
-    award: 'Metamask x Monad Cookoff 2025 - 1st runner up + Envio bonus',
-    link: 'https://github.com/DxcMint868/trade-club-liquidator',
-  },
-  {
     name: 'Clione',
     description:
-      'A TWAP enhancement that help TWAP orders hugged the market price better while reducing slippage and MEV risks.',
+      'TWAP execution that tracks market price more closely while reducing slippage and MEV risk.',
     tags: ['HyperCore', 'Perp', 'DeFi'],
-    award: 'Hyperliquid Hackathon 2025 - Shield TWAP track winner',
+    award: 'Winner, Hyperliquid hackathon 2025 - $5,000',
     link: 'https://github.com/Trong-Tra/Clione',
   },
   {
-    name: 'Terrum',
-    description:
-      "Vietnam's first real estate tokenization platform purpose-built on U2U Network, enabling anyone to invest, earn rental yield, and trade fractional property ownership instantly through digital assets.",
-    tags: ['RWA', 'DeFi', 'NFT'],
-    award: 'Nominated, Honorable Mention, Branding Partnered by U2U Network',
-    link: 'https://github.com/Hirosolo/Terrum',
-  },
-  {
-    name: 'SaigonDAO',
-    description:
-      'A lending protocol that tailors to the unique needs of local Southeast Asian communities.',
-    tags: ['DeFi', 'Lending', 'LST'],
-    award: 'SEA Ideathon 2025 - Champion',
-    link: 'https://github.com/Trong-Tra/SaigonDAO',
+    name: 'TradeClub',
+    description: 'Social trading and prediction market platform.',
+    tags: ['SocialFi', 'Prediction Market', 'DeFi'],
+    award: '1st Runner-Up + Envio bounty, MetaMask hackathon 2025 - $2,000',
+    link: 'https://github.com/0xmoleclub/tradeclub',
   },
   {
     name: 'Defrost',
-    description:
-      'Project hub that growth web3 startups need, from idea to launch and beyond.',
+    description: 'Launch hub for Web3 startups.',
     tags: ['LST', 'XCM', 'Parachain'],
-    award: "Back-to-Back Polkadot Hackathon DeFi Champion ('24 & '25)",
+    award: 'Polkadot Hackathon DeFi champion, 2024 & 2025 - $3,700',
     link: 'https://github.com/Solidithi/Defrost-Contracts',
+  },
+  {
+    name: 'SaigonDAO',
+    description: 'Lending protocol for Southeast Asian communities.',
+    tags: ['DeFi', 'Lending', 'LST'],
+    award: 'SEA Ideathon champion 2025 - $1,500',
+    link: 'https://github.com/Trong-Tra/SaigonDAO',
+  },
+  {
+    name: 'Terrum',
+    description: 'Real estate tokenization on U2U Network.',
+    tags: ['RWA', 'DeFi', 'NFT'],
+    award: 'Branding support from U2U',
+    link: 'https://github.com/Hirosolo/Terrum',
   },
 ];
 
 const stats = [
-  { label: 'Hackathon Wins', value: 5, isNumber: true },
-  { label: 'Prize Money', value: 13000, isNumber: true, prefix: '$', suffix: '+' },
-  { label: 'Years Active', value: 1, isNumber: true, suffix: '+' },
+  { label: 'Hackathon Wins', value: 5, isNumber: true, suffix: '+' },
+  { label: 'Prizes & Funding', value: 13000, isNumber: true, prefix: '$', suffix: '+' },
+  { label: 'Active Since', value: '2022', isNumber: false },
   { label: 'Sleepless Days', value: 26, isNumber: true },
 ];
 

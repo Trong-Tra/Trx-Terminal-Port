@@ -6,7 +6,8 @@ import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 
 export default function Navigation() {
-  const links = ['home', 'products', 'research', 'experience', 'blog', 'contact'];
+  // 'blog' is hidden until there is a post; the /blog route still exists
+  const links = ['home', 'products', 'research', 'experience', 'contact'];
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 

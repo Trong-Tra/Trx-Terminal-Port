@@ -8,8 +8,8 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: 'tron.t.sol',
-  description: 'Blockchain and software developer focused on Rust and web3 development',
-  keywords: ['Rust', 'Web3', 'Blockchain', 'Developer', 'Portfolio'],
+  description: 'Tra Minh Trong - Founder of TORO and Web3 engineer. Building supply-chain traceability on Solana, starting with Vietnamese seafood exports.',
+  keywords: ['Tra Minh Trong', 'TORO', 'Founder', 'Web3', 'Solana', 'Blockchain', 'Traceability', 'Portfolio'],
   generator: 'v0.app',
   icons: {
     icon: [

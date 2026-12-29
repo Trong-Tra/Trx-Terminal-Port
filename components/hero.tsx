@@ -17,7 +17,7 @@ export default function Hero() {
           </h1>
           <div className="text-gray-400 text-base sm:text-lg md:text-xl lg:text-2xl mt-2 sm:mt-4 h-auto sm:h-8 px-2 sm:px-0">
             <Typewriter
-              text={["// web3 jack of all trades, builder, architect, researcher, hacker, bounty hunter"]}
+              text={["// web3 founder who builds, pitches and brings partners in"]}
               speed={40}
               initialDelay={550}
               cursor={false}

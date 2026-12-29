@@ -2,7 +2,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Calendar, User } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import Image from 'next/image';
 
 interface ResearchModalProps {
@@ -15,7 +15,7 @@ interface ResearchModalProps {
     description: string;
     achievements: string[];
     technologies: string[];
-    publicationLink: string;
+    publicationLink?: string;
     images?: {
       src: string;
       caption: string;
@@ -25,8 +25,6 @@ interface ResearchModalProps {
 }
 
 export default function ResearchModal({ isOpen, onClose, paper }: ResearchModalProps) {
-  const [showInPressNotice, setShowInPressNotice] = useState(false);
-
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = 'hidden';
@@ -37,14 +35,6 @@ export default function ResearchModal({ isOpen, onClose, paper }: ResearchModalP
       document.body.style.overflow = 'unset';
     };
   }, [isOpen]);
-
-  const handlePublicationClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    if (paper.publicationLink === '#' || !paper.publicationLink) {
-      e.preventDefault();
-      setShowInPressNotice(true);
-      setTimeout(() => setShowInPressNotice(false), 3000);
-    }
-  };
 
   return (
     <>
@@ -200,64 +190,34 @@ export default function ResearchModal({ isOpen, onClose, paper }: ResearchModalP
                   </div>
                 )}
 
-                <div>
-                  <p className="text-green-400 mb-2">
-                    Is my work helpful to you? Consider citing my publication!
-                  </p>
-                </div>
+                {paper.publicationLink ? (
+                  <>
+                    <div>
+                      <p className="text-green-400 mb-2">
+                        Is my work helpful to you? Consider citing my publication!
+                      </p>
+                    </div>
 
-                <div className="pt-4 flex gap-4">
-                  <a
-                    href={paper.publicationLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={handlePublicationClick}
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-green-400 text-black hover:bg-green-500 transition-colors font-bold"
-                  >
-                    <span>↗</span>
-                    Read Full Publication
-                  </a>
-                </div>
+                    <div className="pt-4 flex gap-4">
+                      <a
+                        href={paper.publicationLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-6 py-3 bg-green-400 text-black hover:bg-green-500 transition-colors font-bold"
+                      >
+                        <span>↗</span>
+                        Read Full Publication
+                      </a>
+                    </div>
+                  </>
+                ) : (
+                  <div className="pt-4">
+                    <span className="inline-block px-6 py-3 border border-gray-600 text-gray-400">
+                      indexing soon
+                    </span>
+                  </div>
+                )}
               </div>
-            </div>
-          </motion.div>
-        </>
-      )}
-    </AnimatePresence>
-
-    {/* In Press Notice Modal */}
-    <AnimatePresence>
-      {showInPressNotice && (
-        <>
-          {/* Darker overlay */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-black/60 z-80"
-            onClick={() => setShowInPressNotice(false)}
-          />
-          
-          {/* Notice box */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.9 }}
-            transition={{ duration: 0.2 }}
-            className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-90 bg-black border-2 border-green-400 p-8 max-w-sm"
-          >
-            <div className="text-center space-y-4">
-              <p className="text-green-400 text-xl font-bold">📄</p>
-              <p className="text-white font-semibold">Publication In Press</p>
-              <p className="text-gray-400 text-sm">
-                This publication is currently under review and will be available soon.
-              </p>
-              <button
-                onClick={() => setShowInPressNotice(false)}
-                className="mt-4 px-6 py-2 bg-green-400 text-black hover:bg-green-500 transition-colors font-bold"
-              >
-                Got it
-              </button>
             </div>
           </motion.div>
         </>

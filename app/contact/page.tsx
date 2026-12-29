@@ -80,37 +80,20 @@ export default function ContactPage() {
 
             <div className="space-y-4 text-gray-300 leading-relaxed text-sm md:text-base">
               <div className="space-y-4 text-gray-300 leading-relaxed">
-                 <p>
-                    I'm down to help if you're building something and need <span className="text-green-400 font-semibold">an extra hand</span>.
-                    If you're new to <span className="text-green-400 font-semibold">web3</span> and want to get started, my team and I are more than happy
-                    to help <span className="text-green-400 font-semibold">bootstrap your journey</span>. We're currently running several projects with
-                    solid direction, strong potential, and room for passionate contributors. <span className="text-green-400 font-semibold">(We do pay you, don't expect much tho...)</span>
+                  <p>
+                    <span className="text-green-400 font-semibold">Partnerships.</span> I&apos;m building <span className="text-green-400 font-semibold">TORO</span>, and I enjoy <span className="text-green-400 font-semibold">connecting good teams</span> with each other. If you run a protocol, an exchange, a community or a supply-chain business and see a fit, tell me <span className="text-green-400 font-semibold">what you&apos;re working on and what you need</span>.
                   </p>
 
                   <p>
-                    If you're a <span className="text-green-400 font-semibold">researcher</span> who feels stuck or needs a professor as a supervisor for your
-                    next paper, feel free to reach out as well. I've been involved in <span className="text-green-400 font-semibold">multiple research
-                    projects</span> and would be glad to support you with <span className="text-green-400 font-semibold">innovative ideas</span>. Just keep in mind
-                    that I'm mostly <span className="text-green-400 font-semibold">industry-focused</span>. I can connect you with the right people rather
-                    than directly participate in the research myself, so you’ve got nothing to worry about.
+                    <span className="text-green-400 font-semibold">Contributors.</span> I&apos;m always looking for <span className="text-green-400 font-semibold">people to build with</span>, across TORO and other Web3 projects. Developers, designers, researchers and community people are all welcome, and <span className="text-green-400 font-semibold">newcomers too</span>. <span className="text-green-400 font-semibold">We do pay (don&apos;t expect much tho...)</span>. We work <span className="text-green-400 font-semibold">remotely</span>, but if you&apos;re around Ho Chi Minh City, coffee or beer is on the table.
                   </p>
 
                   <p>
-                    If you're joining my team on the <span className="text-green-400 font-semibold">industry side</span>, we're pretty chill. 
-                    We work <span className="text-green-400 font-semibold">remotely</span> and don't have strict geographic constraints.
-                    That said, I still prefer if you're in the <span className="text-green-400 font-semibold">HCMC Metropolitan Area</span> so we can
-                    occasionally grab a coffee or a beer.
-                    <br /><br />
-                    For researchers looking for direction or connections through me, I prefer that you
-                    are (or were) a student at one of the <span className="text-green-400 font-semibold">VNU-HCM universities</span>, this ensures we have
-                    some shared foundation to start from and makes the publication paperwork much easier.
+                    <span className="text-green-400 font-semibold">Researchers.</span> Stuck on a paper or looking for a supervisor? I&apos;ve worked on <span className="text-green-400 font-semibold">four blockchain papers</span>, one as first author, and can point you to <span className="text-green-400 font-semibold">the right people</span>. This works best if you&apos;re a current or former <span className="text-green-400 font-semibold">VNU-HCM student</span>, since it makes the paperwork much easier.
                   </p>
 
                   <p>
-                    For any reasonable inquiries, feel free to <span className="text-green-400 font-semibold">book a meeting</span> using the button below or
-                    reach out through my social links above. However, if you're <span className="text-green-400 font-semibold">serious about working
-                    with me</span>, I strongly prefer that you book a meeting so we can have a proper time slot
-                    to discuss everything in detail.
+                    <span className="text-green-400 font-semibold">Best way to reach me.</span> <span className="text-green-400 font-semibold">Book a meeting</span> if you want to go into detail. For anything quick, message me on <span className="text-green-400 font-semibold">Telegram or X</span>.
                   </p>
                 </div>
             </div>
