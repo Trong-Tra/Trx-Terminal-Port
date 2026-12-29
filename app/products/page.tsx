@@ -20,10 +20,9 @@ const products = [
   {
     name: 'Hakifi',
     description:
-      "Nami Foundation's production DeFi platform, featuring my VWAP-based TWAP execution design.",
-    tags: ['DeFi', 'TWAP', 'MEV', 'Production'],
-    award: 'Shipped at Nami Foundation - Real product in production',
-    link: 'https://hakifi.xyz/',
+      "Nami Foundation's DeFi platform, featuring my VWAP-based TWAP execution design.",
+    tags: ['DeFi', 'TWAP', 'MEV'],
+    award: 'Shipped at Nami Foundation',
   },
   {
     name: 'Clione',
@@ -53,13 +52,6 @@ const products = [
     tags: ['DeFi', 'Lending', 'LST'],
     award: 'SEA Ideathon champion 2025 - $1,500',
     link: 'https://github.com/Trong-Tra/SaigonDAO',
-  },
-  {
-    name: 'Terrum',
-    description: 'Real estate tokenization on U2U Network.',
-    tags: ['RWA', 'DeFi', 'NFT'],
-    award: 'Branding support from U2U',
-    link: 'https://github.com/Hirosolo/Terrum',
   },
 ];
 

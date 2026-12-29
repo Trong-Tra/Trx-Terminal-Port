@@ -72,7 +72,6 @@ const experience: Experience[] = [
       'Defrost, a launch hub for Web3 startups: Polkadot Hackathon DeFi champion two years in a row, 2024 and 2025.',
       'SaigonDAO, a lending protocol for Southeast Asian communities: SEA Ideathon 2025 champion.',
       'TradeClub, a social trading and prediction market platform: 1st Runner-Up plus the Envio bounty at the MetaMask hackathon 2025.',
-      'Terrum, real estate tokenization on U2U Network, with branding support from U2U.',
       'Earned $13,000+ in prizes, grants and early-stage funding.',
       'Led Web3 workshops and seminars at universities.',
     ],
