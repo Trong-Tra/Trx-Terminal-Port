@@ -2,13 +2,13 @@
 
 import Navigation from '@/components/navigation';
 import Footer from '@/components/footer';
-import ProductCard from '@/components/product-card';
+import ProductCard, { type ProductCardProps } from '@/components/product-card';
 import Typewriter from '@/components/typewriter';
 import CountUp from '@/components/count-up';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 
-const products = [
+const products: ProductCardProps[] = [
   {
     name: 'TORO',
     description:
@@ -52,6 +52,14 @@ const products = [
     tags: ['DeFi', 'Lending', 'LST'],
     award: 'SEA Ideathon champion 2025 - $1,500',
     link: 'https://github.com/Trong-Tra/SaigonDAO',
+  },
+  {
+    name: 'TwoPeek',
+    description:
+      'What I am building right now: an experimental swap app on Solana. Orders stay sealed until each batch closes, then every order fills at one price. Early stage, running on Devnet.',
+    tags: ['Solana', 'Batch Auction', 'In Development'],
+    link: 'https://twopeek.vercel.app/',
+    source: 'https://github.com/Trong-Tra/TwoPeek',
   },
 ];
 
@@ -138,6 +146,7 @@ export default function ProductsPage() {
                   tags={product.tags}
                   award={product.award}
                   link={product.link}
+                  source={product.source}
                 />
               </motion.div>
             ))}

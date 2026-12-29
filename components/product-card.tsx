@@ -1,11 +1,13 @@
 import Image from 'next/image';
 import { Globe } from 'lucide-react';
 
-interface ProductCardProps {
+export interface ProductCardProps {
   name: string;
   description: string;
   tags: string[];
   link?: string;
+  /** Source repo, when `link` already points to the live site */
+  source?: string;
   award?: string;
 }
 
@@ -14,6 +16,7 @@ export default function ProductCard({
   description,
   tags,
   link,
+  source,
   award,
 }: ProductCardProps) {
   return (
@@ -29,27 +32,29 @@ export default function ProductCard({
             </span>
           )}
         </div>
-        {link && (
-          <a
-            href={link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="shrink-0"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {link.includes('github.com') ? (
-              <Image
-                src="/github-mark.svg"
-                alt="GitHub"
-                width={20}
-                height={20}
-                className="opacity-50 hover:opacity-100 transition-opacity cursor-pointer invert"
-              />
-            ) : (
-              <Globe className="w-5 h-5 opacity-50 hover:opacity-100 transition-opacity text-white" />
-            )}
-          </a>
-        )}
+        <div className="flex gap-3 shrink-0">
+          {[link, source].map((url) => url && (
+            <a
+              key={url}
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+            >
+              {url.includes('github.com') ? (
+                <Image
+                  src="/github-mark.svg"
+                  alt="GitHub"
+                  width={20}
+                  height={20}
+                  className="opacity-50 hover:opacity-100 transition-opacity cursor-pointer invert"
+                />
+              ) : (
+                <Globe className="w-5 h-5 opacity-50 hover:opacity-100 transition-opacity text-white" aria-label="Website" />
+              )}
+            </a>
+          ))}
+        </div>
       </div>
 
       <p className="text-sm text-gray-300 leading-relaxed flex-grow">{description}</p>
